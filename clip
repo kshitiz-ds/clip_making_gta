@@ -1,0 +1,2 @@
+#!/bin/zsh
+uv run python clipper.py "$@"
