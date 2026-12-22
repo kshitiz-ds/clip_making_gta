@@ -8,3 +8,10 @@ Assets directory have config for channel intro after the hook with the audio eff
 Output directory will save the short & long videos with video title, video tags and video description.
 
 Profiles hold the task that the AI will perform.
+
+Command to Runt he mode - 
+
+python3 -m json.tool assets/cta_theme.json >/dev/null && ./clip "https://www.youtube.com/your_video_link" --private or --public
+
+add --private = if video is private
+add --public = if video is public
