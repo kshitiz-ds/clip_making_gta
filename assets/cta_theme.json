@@ -1,0 +1,23 @@
+{
+  "bg_color": "#0B0D14",
+  "accent_color": "#FF1744",
+  "brand_text_color": "#FFFFFF",
+  "subscribe_btn_color": "#E50914",
+  "subscribe_text_color": "#FFFFFF",
+  "subscribed_btn_color": "#FFFFFF",
+  "subscribed_text_color": "#0B0D14",
+  "subtext_color": "#D8DCE6",
+  "subtext_label": "LIKE   |   SHARE   |   COMMENT",
+  "short_card_opacity": 220,
+  "short_overlay_position": "center",
+  "short_overlay_margin_px": 300,
+  "short_overlay_scale": 0.92,
+  "short_overlay_start_sec": 0.4,
+  "short_overlay_duration_sec": 3.0,
+  "greenscreen_color": "0x00FF00",
+  "greenscreen_similarity": 0.24,
+  "greenscreen_blend": 0.1,
+  "greenscreen_position": "bottom",
+  "greenscreen_margin_px": 220,
+  "greenscreen_scale": 0.95
+}
